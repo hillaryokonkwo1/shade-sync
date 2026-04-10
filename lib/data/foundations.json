@@ -1,0 +1,871 @@
+{
+  "brands": [
+    {
+      "id": "nars",
+      "name": "NARS",
+      "description": "Bold, iconic makeup with high-performance formulas",
+      "website": "https://www.narscosmetics.com",
+      "priceRange": "luxury"
+    },
+    {
+      "id": "fenty",
+      "name": "Fenty Beauty",
+      "description": "Beauty for all, featuring an inclusive shade range",
+      "website": "https://www.fentybeauty.com",
+      "priceRange": "mid-range"
+    },
+    {
+      "id": "mac",
+      "name": "MAC Cosmetics",
+      "description": "Professional makeup artistry brand",
+      "website": "https://www.maccosmetics.com",
+      "priceRange": "mid-range"
+    },
+    {
+      "id": "maybelline",
+      "name": "Maybelline",
+      "description": "Accessible, trendy makeup for everyone",
+      "website": "https://www.maybelline.com",
+      "priceRange": "drugstore"
+    },
+    {
+      "id": "charlotte-tilbury",
+      "name": "Charlotte Tilbury",
+      "description": "Luxury makeup inspired by iconic looks",
+      "website": "https://www.charlottetilbury.com",
+      "priceRange": "luxury"
+    }
+  ],
+  "foundations": [
+    {
+      "id": "nars-natural-radiant-longwear",
+      "brandId": "nars",
+      "name": "Natural Radiant Longwear Foundation",
+      "finish": "radiant",
+      "coverage": "medium",
+      "suitableForSkinTypes": ["all"],
+      "price": 52,
+      "shades": [
+        {
+          "id": "nars-nrlw-oslo",
+          "name": "Oslo",
+          "hex": "#F5D3BC",
+          "undertone": "neutral",
+          "description": "Fair with neutral undertones"
+        },
+        {
+          "id": "nars-nrlw-gobi",
+          "name": "Gobi",
+          "hex": "#F0C6A8",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "nars-nrlw-deauville",
+          "name": "Deauville",
+          "hex": "#EDBB9D",
+          "undertone": "warm",
+          "description": "Light medium with warm undertones"
+        },
+        {
+          "id": "nars-nrlw-punjab",
+          "name": "Punjab",
+          "hex": "#E8B79A",
+          "undertone": "warm",
+          "description": "Light medium with warm undertones"
+        },
+        {
+          "id": "nars-nrlw-macao",
+          "name": "Macao",
+          "hex": "#D9A382",
+          "undertone": "warm",
+          "description": "Medium with warm peachy undertones"
+        },
+        {
+          "id": "nars-nrlw-stromboli",
+          "name": "Stromboli",
+          "hex": "#C89472",
+          "undertone": "warm",
+          "description": "Medium tan with warm undertones"
+        },
+        {
+          "id": "nars-nrlw-syracuse",
+          "name": "Syracuse",
+          "hex": "#B8805E",
+          "undertone": "warm",
+          "description": "Medium deep with warm undertones"
+        },
+        {
+          "id": "nars-nrlw-tahoe",
+          "name": "Tahoe",
+          "hex": "#A3714F",
+          "undertone": "neutral",
+          "description": "Deep with neutral undertones"
+        },
+        {
+          "id": "nars-nrlw-cadiz",
+          "name": "Cadiz",
+          "hex": "#8E5D42",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "nars-light-reflecting",
+      "brandId": "nars",
+      "name": "Light Reflecting Foundation",
+      "finish": "radiant",
+      "coverage": "buildable",
+      "suitableForSkinTypes": ["dry", "normal", "mature"],
+      "price": 52,
+      "shades": [
+        {
+          "id": "nars-lr-oslo",
+          "name": "Oslo",
+          "hex": "#F5D3BC",
+          "undertone": "neutral",
+          "description": "Fair with neutral undertones"
+        },
+        {
+          "id": "nars-lr-gobi",
+          "name": "Gobi",
+          "hex": "#F0C6A8",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "nars-lr-punjab",
+          "name": "Punjab",
+          "hex": "#E8B79A",
+          "undertone": "warm",
+          "description": "Light medium with warm undertones"
+        },
+        {
+          "id": "nars-lr-macao",
+          "name": "Macao",
+          "hex": "#D9A382",
+          "undertone": "warm",
+          "description": "Medium with warm peachy undertones"
+        },
+        {
+          "id": "nars-lr-syracuse",
+          "name": "Syracuse",
+          "hex": "#B8805E",
+          "undertone": "warm",
+          "description": "Medium deep with warm undertones"
+        },
+        {
+          "id": "nars-lr-tahoe",
+          "name": "Tahoe",
+          "hex": "#A3714F",
+          "undertone": "neutral",
+          "description": "Deep with neutral undertones"
+        }
+      ]
+    },
+    {
+      "id": "nars-sheer-glow",
+      "brandId": "nars",
+      "name": "Sheer Glow Foundation",
+      "finish": "natural",
+      "coverage": "medium",
+      "suitableForSkinTypes": ["dry", "normal", "combination"],
+      "price": 50,
+      "shades": [
+        {
+          "id": "nars-sg-oslo",
+          "name": "Oslo",
+          "hex": "#F5D3BC",
+          "undertone": "neutral",
+          "description": "Fair with neutral undertones"
+        },
+        {
+          "id": "nars-sg-gobi",
+          "name": "Gobi",
+          "hex": "#F0C6A8",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "nars-sg-punjab",
+          "name": "Punjab",
+          "hex": "#E8B79A",
+          "undertone": "warm",
+          "description": "Light medium with warm undertones"
+        },
+        {
+          "id": "nars-sg-macao",
+          "name": "Macao",
+          "hex": "#D9A382",
+          "undertone": "warm",
+          "description": "Medium with warm peachy undertones"
+        },
+        {
+          "id": "nars-sg-stromboli",
+          "name": "Stromboli",
+          "hex": "#C89472",
+          "undertone": "warm",
+          "description": "Medium tan with warm undertones"
+        },
+        {
+          "id": "nars-sg-syracuse",
+          "name": "Syracuse",
+          "hex": "#B8805E",
+          "undertone": "warm",
+          "description": "Medium deep with warm undertones"
+        },
+        {
+          "id": "nars-sg-tahoe",
+          "name": "Tahoe",
+          "hex": "#A3714F",
+          "undertone": "neutral",
+          "description": "Deep with neutral undertones"
+        },
+        {
+          "id": "nars-sg-cadiz",
+          "name": "Cadiz",
+          "hex": "#8E5D42",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "fenty-pro-filtr",
+      "brandId": "fenty",
+      "name": "Pro Filt'r Soft Matte Foundation",
+      "finish": "matte",
+      "coverage": "full",
+      "suitableForSkinTypes": ["oily", "combination"],
+      "price": 42,
+      "shades": [
+        {
+          "id": "fenty-pf-100",
+          "name": "100",
+          "hex": "#F7D9C4",
+          "undertone": "cool",
+          "description": "Fair with cool undertones"
+        },
+        {
+          "id": "fenty-pf-150",
+          "name": "150",
+          "hex": "#F5CCAF",
+          "undertone": "neutral",
+          "description": "Fair light with neutral undertones"
+        },
+        {
+          "id": "fenty-pf-200",
+          "name": "200",
+          "hex": "#F0BFA0",
+          "undertone": "warm",
+          "description": "Light with warm peachy undertones"
+        },
+        {
+          "id": "fenty-pf-290",
+          "name": "290",
+          "hex": "#DBA586",
+          "undertone": "warm",
+          "description": "Medium with warm undertones"
+        },
+        {
+          "id": "fenty-pf-320",
+          "name": "320",
+          "hex": "#D19B7A",
+          "undertone": "warm",
+          "description": "Medium with warm golden undertones"
+        },
+        {
+          "id": "fenty-pf-370",
+          "name": "370",
+          "hex": "#C18D68",
+          "undertone": "warm",
+          "description": "Medium tan with warm undertones"
+        },
+        {
+          "id": "fenty-pf-410",
+          "name": "410",
+          "hex": "#A3724F",
+          "undertone": "neutral",
+          "description": "Deep with neutral undertones"
+        },
+        {
+          "id": "fenty-pf-450",
+          "name": "450",
+          "hex": "#8E5F40",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "fenty-eaze-drop",
+      "brandId": "fenty",
+      "name": "Eaze Drop Blurring Skin Tint",
+      "finish": "natural",
+      "coverage": "light",
+      "suitableForSkinTypes": ["all"],
+      "price": 32,
+      "shades": [
+        {
+          "id": "fenty-ed-1",
+          "name": "1",
+          "hex": "#F8DCC5",
+          "undertone": "cool",
+          "description": "Fair with cool undertones"
+        },
+        {
+          "id": "fenty-ed-3",
+          "name": "3",
+          "hex": "#F4CEB0",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "fenty-ed-5",
+          "name": "5",
+          "hex": "#EEC09F",
+          "undertone": "warm",
+          "description": "Light with warm undertones"
+        },
+        {
+          "id": "fenty-ed-6",
+          "name": "6",
+          "hex": "#E3B292",
+          "undertone": "warm",
+          "description": "Light medium with warm undertones"
+        },
+        {
+          "id": "fenty-ed-8",
+          "name": "8",
+          "hex": "#D9A584",
+          "undertone": "warm",
+          "description": "Medium with warm undertones"
+        },
+        {
+          "id": "fenty-ed-10",
+          "name": "10",
+          "hex": "#C89870",
+          "undertone": "warm",
+          "description": "Medium tan with warm undertones"
+        },
+        {
+          "id": "fenty-ed-12",
+          "name": "12",
+          "hex": "#B88460",
+          "undertone": "neutral",
+          "description": "Medium deep with neutral undertones"
+        },
+        {
+          "id": "fenty-ed-14",
+          "name": "14",
+          "hex": "#A37350",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "mac-studio-fix-fluid",
+      "brandId": "mac",
+      "name": "Studio Fix Fluid SPF 15",
+      "finish": "natural",
+      "coverage": "full",
+      "suitableForSkinTypes": ["oily", "combination", "normal"],
+      "price": 38,
+      "shades": [
+        {
+          "id": "mac-sf-nc15",
+          "name": "NC15",
+          "hex": "#F4C9AD",
+          "undertone": "neutral",
+          "description": "Fair neutral cool"
+        },
+        {
+          "id": "mac-sf-nw20",
+          "name": "NW20",
+          "hex": "#F0C4A4",
+          "undertone": "neutral",
+          "description": "Light neutral warm"
+        },
+        {
+          "id": "mac-sf-nc25",
+          "name": "NC25",
+          "hex": "#E8B898",
+          "undertone": "warm",
+          "description": "Light medium neutral cool"
+        },
+        {
+          "id": "mac-sf-nc35",
+          "name": "NC35",
+          "hex": "#D6A484",
+          "undertone": "warm",
+          "description": "Medium neutral cool"
+        },
+        {
+          "id": "mac-sf-nc40",
+          "name": "NC40",
+          "hex": "#CA9573",
+          "undertone": "warm",
+          "description": "Medium tan neutral cool"
+        },
+        {
+          "id": "mac-sf-nc45",
+          "name": "NC45",
+          "hex": "#B78560",
+          "undertone": "warm",
+          "description": "Medium deep neutral cool"
+        },
+        {
+          "id": "mac-sf-nw45",
+          "name": "NW45",
+          "hex": "#B5864E",
+          "undertone": "neutral",
+          "description": "Medium deep neutral warm"
+        },
+        {
+          "id": "mac-sf-nc50",
+          "name": "NC50",
+          "hex": "#9E6F48",
+          "undertone": "warm",
+          "description": "Deep neutral cool"
+        }
+      ]
+    },
+    {
+      "id": "mac-face-and-body",
+      "brandId": "mac",
+      "name": "Face and Body Foundation",
+      "finish": "natural",
+      "coverage": "buildable",
+      "suitableForSkinTypes": ["all"],
+      "price": 35,
+      "shades": [
+        {
+          "id": "mac-fb-c1",
+          "name": "C1",
+          "hex": "#F6D4BD",
+          "undertone": "cool",
+          "description": "Fair with cool undertones"
+        },
+        {
+          "id": "mac-fb-c2",
+          "name": "C2",
+          "hex": "#F1C8AB",
+          "undertone": "cool",
+          "description": "Light with cool undertones"
+        },
+        {
+          "id": "mac-fb-n2",
+          "name": "N2",
+          "hex": "#EFCAAC",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "mac-fb-c3",
+          "name": "C3",
+          "hex": "#E9B89A",
+          "undertone": "cool",
+          "description": "Light medium with cool undertones"
+        },
+        {
+          "id": "mac-fb-c4",
+          "name": "C4",
+          "hex": "#D8A786",
+          "undertone": "cool",
+          "description": "Medium with cool undertones"
+        },
+        {
+          "id": "mac-fb-c5",
+          "name": "C5",
+          "hex": "#CA9674",
+          "undertone": "cool",
+          "description": "Medium tan with cool undertones"
+        },
+        {
+          "id": "mac-fb-c6",
+          "name": "C6",
+          "hex": "#B88662",
+          "undertone": "cool",
+          "description": "Medium deep with cool undertones"
+        },
+        {
+          "id": "mac-fb-c7",
+          "name": "C7",
+          "hex": "#A37451",
+          "undertone": "cool",
+          "description": "Deep with cool undertones"
+        }
+      ]
+    },
+    {
+      "id": "maybelline-fit-me",
+      "brandId": "maybelline",
+      "name": "Fit Me Matte + Poreless",
+      "finish": "matte",
+      "coverage": "medium",
+      "suitableForSkinTypes": ["oily", "combination"],
+      "price": 8,
+      "shades": [
+        {
+          "id": "may-fm-110",
+          "name": "110 Porcelain",
+          "hex": "#F8DBC8",
+          "undertone": "cool",
+          "description": "Fair porcelain with cool undertones"
+        },
+        {
+          "id": "may-fm-120",
+          "name": "120 Classic Ivory",
+          "hex": "#F3CDAF",
+          "undertone": "neutral",
+          "description": "Light ivory with neutral undertones"
+        },
+        {
+          "id": "may-fm-220",
+          "name": "220 Natural Beige",
+          "hex": "#E5B495",
+          "undertone": "warm",
+          "description": "Light medium beige with warm undertones"
+        },
+        {
+          "id": "may-fm-310",
+          "name": "310 Sun Beige",
+          "hex": "#D8A07F",
+          "undertone": "warm",
+          "description": "Medium with warm golden undertones"
+        },
+        {
+          "id": "may-fm-322",
+          "name": "322 Warm Honey",
+          "hex": "#D29877",
+          "undertone": "warm",
+          "description": "Medium tan with warm honey undertones"
+        },
+        {
+          "id": "may-fm-355",
+          "name": "355 Coconut",
+          "hex": "#BA8462",
+          "undertone": "warm",
+          "description": "Medium deep with warm undertones"
+        },
+        {
+          "id": "may-fm-360",
+          "name": "360 Mocha",
+          "hex": "#A87458",
+          "undertone": "neutral",
+          "description": "Deep with neutral undertones"
+        },
+        {
+          "id": "may-fm-375",
+          "name": "375 Java",
+          "hex": "#8D5E43",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "maybelline-fit-me-dewy",
+      "brandId": "maybelline",
+      "name": "Fit Me Dewy + Smooth",
+      "finish": "dewy",
+      "coverage": "medium",
+      "suitableForSkinTypes": ["dry", "normal"],
+      "price": 8,
+      "shades": [
+        {
+          "id": "may-fd-115",
+          "name": "115 Ivory",
+          "hex": "#F5D1B5",
+          "undertone": "neutral",
+          "description": "Fair with neutral undertones"
+        },
+        {
+          "id": "may-fd-120",
+          "name": "120 Classic Ivory",
+          "hex": "#F3CDAF",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "may-fd-220",
+          "name": "220 Natural Beige",
+          "hex": "#E5B495",
+          "undertone": "warm",
+          "description": "Light medium with warm undertones"
+        },
+        {
+          "id": "may-fd-310",
+          "name": "310 Sun Beige",
+          "hex": "#D8A07F",
+          "undertone": "warm",
+          "description": "Medium with warm undertones"
+        },
+        {
+          "id": "may-fd-330",
+          "name": "330 Toffee",
+          "hex": "#CD9975",
+          "undertone": "warm",
+          "description": "Medium tan with warm undertones"
+        },
+        {
+          "id": "may-fd-355",
+          "name": "355 Coconut",
+          "hex": "#BA8462",
+          "undertone": "warm",
+          "description": "Medium deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "maybelline-superstay",
+      "brandId": "maybelline",
+      "name": "Super Stay Full Coverage",
+      "finish": "matte",
+      "coverage": "full",
+      "suitableForSkinTypes": ["oily", "combination"],
+      "price": 10,
+      "shades": [
+        {
+          "id": "may-ss-102",
+          "name": "102 Fair Porcelain",
+          "hex": "#F7D4BA",
+          "undertone": "cool",
+          "description": "Fair with cool undertones"
+        },
+        {
+          "id": "may-ss-112",
+          "name": "112 Natural Ivory",
+          "hex": "#F4D0B2",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "may-ss-120",
+          "name": "120 Classic Ivory",
+          "hex": "#F2CDAF",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "may-ss-220",
+          "name": "220 Natural Beige",
+          "hex": "#E5B495",
+          "undertone": "warm",
+          "description": "Light medium with warm undertones"
+        },
+        {
+          "id": "may-ss-310",
+          "name": "310 Sun Beige",
+          "hex": "#D8A07F",
+          "undertone": "warm",
+          "description": "Medium with warm undertones"
+        },
+        {
+          "id": "may-ss-330",
+          "name": "330 Toffee",
+          "hex": "#CD9975",
+          "undertone": "warm",
+          "description": "Medium tan with warm undertones"
+        },
+        {
+          "id": "may-ss-355",
+          "name": "355 Coconut",
+          "hex": "#BA8462",
+          "undertone": "warm",
+          "description": "Medium deep with warm undertones"
+        },
+        {
+          "id": "may-ss-375",
+          "name": "375 Java",
+          "hex": "#8D5E43",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "ct-magic-foundation",
+      "brandId": "charlotte-tilbury",
+      "name": "Magic Foundation",
+      "finish": "natural",
+      "coverage": "medium",
+      "suitableForSkinTypes": ["all"],
+      "price": 44,
+      "shades": [
+        {
+          "id": "ct-mf-1",
+          "name": "1 Fair",
+          "hex": "#F6D5BD",
+          "undertone": "cool",
+          "description": "Fair with cool pink undertones"
+        },
+        {
+          "id": "ct-mf-3",
+          "name": "3 Fair",
+          "hex": "#F2CAAB",
+          "undertone": "neutral",
+          "description": "Light fair with neutral undertones"
+        },
+        {
+          "id": "ct-mf-5",
+          "name": "5 Medium",
+          "hex": "#E8B794",
+          "undertone": "warm",
+          "description": "Light medium with warm undertones"
+        },
+        {
+          "id": "ct-mf-7",
+          "name": "7 Medium",
+          "hex": "#DAA57E",
+          "undertone": "warm",
+          "description": "Medium with warm golden undertones"
+        },
+        {
+          "id": "ct-mf-8",
+          "name": "8 Medium",
+          "hex": "#CD9670",
+          "undertone": "warm",
+          "description": "Medium tan with warm undertones"
+        },
+        {
+          "id": "ct-mf-9",
+          "name": "9 Tan",
+          "hex": "#BE8660",
+          "undertone": "warm",
+          "description": "Medium deep with warm undertones"
+        },
+        {
+          "id": "ct-mf-11",
+          "name": "11 Deep",
+          "hex": "#A2714D",
+          "undertone": "neutral",
+          "description": "Deep with neutral undertones"
+        },
+        {
+          "id": "ct-mf-13",
+          "name": "13 Deep",
+          "hex": "#8C5E3F",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "ct-beautiful-skin",
+      "brandId": "charlotte-tilbury",
+      "name": "Beautiful Skin Foundation",
+      "finish": "radiant",
+      "coverage": "medium-full",
+      "suitableForSkinTypes": ["all"],
+      "price": 44,
+      "shades": [
+        {
+          "id": "ct-bs-1",
+          "name": "1 Porcelain",
+          "hex": "#F7D9C4",
+          "undertone": "cool",
+          "description": "Very fair with cool undertones"
+        },
+        {
+          "id": "ct-bs-3",
+          "name": "3 Fair",
+          "hex": "#F3CEB0",
+          "undertone": "neutral",
+          "description": "Fair with neutral undertones"
+        },
+        {
+          "id": "ct-bs-5",
+          "name": "5 Light",
+          "hex": "#E9B997",
+          "undertone": "warm",
+          "description": "Light with warm undertones"
+        },
+        {
+          "id": "ct-bs-7",
+          "name": "7 Medium",
+          "hex": "#DBA780",
+          "undertone": "warm",
+          "description": "Medium with warm undertones"
+        },
+        {
+          "id": "ct-bs-9",
+          "name": "9 Tan",
+          "hex": "#C48A67",
+          "undertone": "neutral",
+          "description": "Tan with neutral undertones"
+        },
+        {
+          "id": "ct-bs-11",
+          "name": "11 Deep",
+          "hex": "#A57251",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    },
+    {
+      "id": "ct-airbrush-flawless",
+      "brandId": "charlotte-tilbury",
+      "name": "Airbrush Flawless Foundation",
+      "finish": "matte",
+      "coverage": "full",
+      "suitableForSkinTypes": ["oily", "combination"],
+      "price": 44,
+      "shades": [
+        {
+          "id": "ct-af-1",
+          "name": "1 Cool",
+          "hex": "#F8DAC3",
+          "undertone": "cool",
+          "description": "Fair with cool undertones"
+        },
+        {
+          "id": "ct-af-3",
+          "name": "3 Neutral",
+          "hex": "#F4CDB0",
+          "undertone": "neutral",
+          "description": "Fair with neutral undertones"
+        },
+        {
+          "id": "ct-af-5",
+          "name": "5 Neutral",
+          "hex": "#EABA99",
+          "undertone": "neutral",
+          "description": "Light with neutral undertones"
+        },
+        {
+          "id": "ct-af-7",
+          "name": "7 Warm",
+          "hex": "#DCA881",
+          "undertone": "warm",
+          "description": "Medium with warm undertones"
+        },
+        {
+          "id": "ct-af-9",
+          "name": "9 Warm",
+          "hex": "#C58B68",
+          "undertone": "warm",
+          "description": "Tan with warm undertones"
+        },
+        {
+          "id": "ct-af-11",
+          "name": "11 Neutral",
+          "hex": "#A67352",
+          "undertone": "neutral",
+          "description": "Deep with neutral undertones"
+        },
+        {
+          "id": "ct-af-13",
+          "name": "13 Warm",
+          "hex": "#8F6042",
+          "undertone": "warm",
+          "description": "Deep with warm undertones"
+        }
+      ]
+    }
+  ],
+  "lastUpdated": "2026-03-25T00:00:00.000Z"
+}
